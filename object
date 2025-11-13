@@ -1,0 +1,26 @@
+#include<iostream>
+#include<string>
+using namespace std;
+
+class Bird(
+private:
+string name;
+int age;
+bool canFly;
+
+public:
+//Constructor to initialize attributes
+Bird(string n,int a, bool f) : name(n), age(a), canFly(f) {}
+//Method to display bird information
+void displayInfo() {
+cout<<"Name:"<<name<<endl;
+cout<<"Age:"<<age<<"years"<<endl;
+cout<<"Can fly:" <<canFly?"Yes":"No")<<endl;
+}
+};
+int main() {
+Bird sparrow("Sparrow", 2, true);
+sparrow.displaInfo();
+return 0;
+}
+
